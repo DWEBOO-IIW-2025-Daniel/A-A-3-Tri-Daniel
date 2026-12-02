@@ -286,7 +286,7 @@ function exercicio13() {
   let somaImpar = 0;
 
   for (let i = 1; i <= 20; i++) {
-    let n = Number(prompt("Digite o " + i + "º número:"));
+    let n = Number(prompt(`Digite o número ${i}:`));
     if (n % 2 === 0) {
       somaPar += n;
     } else {
@@ -308,7 +308,7 @@ function exercicio14() {
 
 // 15
 function exercicio15() {
-  let termo = Number(prompt("Primeiro termo da PG:"));
+  let termo = Number(prompt("Primeiro termo da progressão:"));
   let razao = Number(prompt("Razão:"));
   let pg = [];
 
@@ -322,7 +322,7 @@ function exercicio15() {
 
 // 16
 function exercicio16() {
-  let termo = Number(prompt("Primeiro termo da PA:"));
+  let termo = Number(prompt("Primeiro termo da progressão:"));
   let razao = Number(prompt("Razão:"));
   let pa = [];
 
@@ -337,15 +337,15 @@ function exercicio16() {
 // 17
 function exercicio17() {
   let a = Number(prompt("Valor de A:"));
-  if (a === 0) {
+  if (a == 0) {
     alert("Não é uma equação do segundo grau.");
-    return;
+    return
   }
 
   let b = Number(prompt("Valor de B:"));
   let c = Number(prompt("Valor de C:"));
 
-  let delta = (b * b) - (4 * a * c);
+  let delta = (b ** 2) - (4 * a * c);
 
   if (delta < 0) {
     alert("Não possui raízes reais.");
@@ -377,8 +377,8 @@ function exercicio18() {
 
 // 19
 function exercicio19() {
-  let n = Number(prompt("Digite um número:"));
-  let pares = [];
+  const n = Number(prompt("Digite um número:"));
+  const pares = [];
   let impares = [];
 
   for (let i = n; i <= n + 100; i++) {
